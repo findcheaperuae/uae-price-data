@@ -1,0 +1,291 @@
+{
+ "name": "uae-price-data",
+ "title": "UAE price data: supermarket price levels, grocery prices and a discount check",
+ "version": "2026.12",
+ "created": "2026-12-24",
+ "homepage": "https://github.com/findcheaperuae/uae-price-data",
+ "description": "How much the same groceries cost at each UAE supermarket, measured on thousands of identical products; prices of everyday items; and what advertised discounts were a month before.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "title": "Creative Commons Attribution 4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "sources": [
+  {
+   "title": "The stores' own websites, read by FindCheaperUAE",
+   "path": "https://findcheaperuae.com/how-we-check.html"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "FindCheaperUAE",
+   "path": "https://findcheaperuae.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "prices",
+  "groceries",
+  "supermarkets",
+  "United Arab Emirates",
+  "Dubai",
+  "cost of living",
+  "discounts"
+ ],
+ "resources": [
+  {
+   "name": "supermarket-price-levels",
+   "path": "supermarkets/index.csv",
+   "title": "Price level of each supermarket against the cheapest one, every date",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "the day the prices were compared"
+     },
+     {
+      "name": "store",
+      "type": "string",
+      "description": "supermarket"
+     },
+     {
+      "name": "percent_above_cheapest",
+      "type": "number",
+      "description": "how much more the same groceries cost than at the cheapest supermarket"
+     },
+     {
+      "name": "products_compared",
+      "type": "integer",
+      "description": "the store's products sold at three or more of the stores"
+     },
+     {
+      "name": "lowest_price_share_percent",
+      "type": "number",
+      "description": "share of those products on which the store has the lowest price"
+     }
+    ]
+   }
+  },
+  {
+   "name": "grocery-prices",
+   "path": "groceries/index.csv",
+   "title": "Everyday groceries: price at a typical supermarket and the cheapest, every date",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "the day the prices were compared"
+     },
+     {
+      "name": "group",
+      "type": "string",
+      "description": "kind of product"
+     },
+     {
+      "name": "item",
+      "type": "string",
+      "description": "product"
+     },
+     {
+      "name": "amount",
+      "type": "string",
+      "description": "the amount the price is for"
+     },
+     {
+      "name": "typical_supermarket_aed",
+      "type": "number",
+      "description": "the middle of the supermarkets' own cheapest plain product in a household pack, in AED"
+     },
+     {
+      "name": "cheapest_price_aed",
+      "type": "number",
+      "description": "the lowest of them, in AED"
+     },
+     {
+      "name": "cheapest_at",
+      "type": "string",
+      "description": "supermarket with that price"
+     },
+     {
+      "name": "supermarkets",
+      "type": "integer",
+      "description": "supermarkets compared"
+     }
+    ]
+   }
+  },
+  {
+   "name": "store-pairs",
+   "path": "supermarkets/2026-12-24/store_pairs.csv",
+   "title": "Two supermarkets at a time, on the products both sell",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "the day the prices were compared"
+     },
+     {
+      "name": "cheaper_store",
+      "type": "string",
+      "description": "the cheaper of the two"
+     },
+     {
+      "name": "other_store",
+      "type": "string",
+      "description": "the other one"
+     },
+     {
+      "name": "same_products",
+      "type": "integer",
+      "description": "products both sell"
+     },
+     {
+      "name": "cheaper_by_percent",
+      "type": "number",
+      "description": "how much cheaper on average (geometric mean)"
+     },
+     {
+      "name": "cheaper_store_lower_share_percent",
+      "type": "number",
+      "description": "share of the products on which the cheaper store has the lower price"
+     }
+    ]
+   }
+  },
+  {
+   "name": "departments",
+   "path": "supermarkets/2026-12-24/departments.csv",
+   "title": "The cheapest supermarket of each department",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "the day the prices were compared"
+     },
+     {
+      "name": "department",
+      "type": "string",
+      "description": "kind of product"
+     },
+     {
+      "name": "cheapest_store",
+      "type": "string",
+      "description": "cheapest supermarket"
+     },
+     {
+      "name": "percent_under_average",
+      "type": "number",
+      "description": "how far under the average supermarket"
+     },
+     {
+      "name": "second_cheapest_store",
+      "type": "string",
+      "description": "the next one"
+     }
+    ]
+   }
+  },
+  {
+   "name": "basket",
+   "path": "supermarkets/2026-12-24/basket.csv",
+   "title": "Twenty everyday products at five supermarkets",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "the day the prices were compared"
+     },
+     {
+      "name": "product",
+      "type": "string",
+      "description": "product"
+     },
+     {
+      "name": "barcode",
+      "type": "string",
+      "description": "GTIN"
+     },
+     {
+      "name": "store",
+      "type": "string",
+      "description": "supermarket"
+     },
+     {
+      "name": "price_aed",
+      "type": "number",
+      "description": "price in AED"
+     }
+    ]
+   }
+  },
+  {
+   "name": "discounts",
+   "path": "discounts/2026-12-23/discounts.csv",
+   "title": "Advertised discounts of 20% and more against the price of a month before",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "group",
+      "type": "string",
+      "description": "all, a department or a size of discount"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "its name"
+     },
+     {
+      "name": "compared_with",
+      "type": "date",
+      "description": "the earlier day"
+     },
+     {
+      "name": "products",
+      "type": "integer",
+      "description": "products compared"
+     },
+     {
+      "name": "cheaper_percent",
+      "type": "number",
+      "description": "share that costs less than on the earlier day"
+     },
+     {
+      "name": "same_price_percent",
+      "type": "number",
+      "description": "share within 2% of the earlier price"
+     },
+     {
+      "name": "dearer_percent",
+      "type": "number",
+      "description": "share that costs more"
+     }
+    ]
+   }
+  }
+ ]
+}
