@@ -1,0 +1,38 @@
+date,group,item,amount,typical_supermarket_aed,cheapest_price_aed,cheapest_at,supermarkets
+2026-12-24,Fruit and vegetables,Tomatoes,1 kg,7,6.96,Lulu Hypermarket,5
+2026-12-24,Fruit and vegetables,Potatoes,1 kg,6.21,3.33,VIVA,6
+2026-12-24,Fruit and vegetables,Onions,1 kg,5.78,2.95,Lulu Hypermarket,8
+2026-12-24,Fruit and vegetables,Cucumbers,1 kg,5,4.4,Barakat,6
+2026-12-24,Fruit and vegetables,Carrots,1 kg,8.72,5.5,Barakat,8
+2026-12-24,Fruit and vegetables,Garlic,250 g,4.15,2.74,Lulu Hypermarket,7
+2026-12-24,Fruit and vegetables,Lemons,500 g,3.98,3.48,Lulu Hypermarket,4
+2026-12-24,Fruit and vegetables,Bananas,1 kg,9.95,4.95,Lulu Hypermarket,6
+2026-12-24,Fruit and vegetables,Apples,1 kg,9.95,5.95,Lulu Hypermarket,7
+2026-12-24,Fruit and vegetables,Oranges,1 kg,5.1,2.99,VIVA,7
+2026-12-24,Fruit and vegetables,Mangoes,1 kg,15.05,9.99,VIVA,6
+2026-12-24,Milk eggs and dairy,Fresh milk,1 litre,6.06,5.50,Grandiose Supermarket,8
+2026-12-24,Milk eggs and dairy,Long-life milk,1 litre,4.44,3.00,Lulu Hypermarket,10
+2026-12-24,Milk eggs and dairy,Eggs,12,7.99,6.40,Nesto Hypermarket,10
+2026-12-24,Milk eggs and dairy,Plain yoghurt,1 kg,6.95,4.95,Lulu Hypermarket,9
+2026-12-24,Milk eggs and dairy,Cheddar cheese,250 g,14.77,8.25,Union Coop,8
+2026-12-24,Milk eggs and dairy,Butter,200 g,9.70,7.98,Union Coop,11
+2026-12-24,Meat and fish,Chicken breast,1 kg,23.20,15.99,Nesto Hypermarket,10
+2026-12-24,Meat and fish,Whole chicken,1 kg,19.17,13.95,Union Coop,9
+2026-12-24,Meat and fish,Minced beef,1 kg,46.22,30.62,Choithrams,6
+2026-12-24,Meat and fish,Salmon,1 kg,93.80,64.98,Nesto Hypermarket,6
+2026-12-24,Meat and fish,Shrimp,1 kg,57.48,24.65,Lulu Hypermarket,9
+2026-12-24,Pantry,Basmati rice,1 kg,5.60,4.40,Nesto Hypermarket,8
+2026-12-24,Pantry,Bread,500 g,4.88,3.12,Union Coop,12
+2026-12-24,Pantry,Flour,1 kg,4.7,3.35,Lulu Hypermarket,9
+2026-12-24,Pantry,Sugar,1 kg,4.31,3.5,Choithrams,8
+2026-12-24,Pantry,Pasta,500 g,4.69,3.12,Union Coop,10
+2026-12-24,Pantry,Lentils,1 kg,16.13,8.48,Union Coop,8
+2026-12-24,Pantry,Sunflower oil,1.5 litres,18.28,11.96,Day To Day,9
+2026-12-24,Pantry,Olive oil,500 ml,19.62,11.98,Union Coop,10
+2026-12-24,Pantry,Tuna,160 g,4.51,3.33,Lulu Hypermarket,10
+2026-12-24,Drinks,Bottled water,6 x 1.5 L,4.92,3.49,VIVA,8
+2026-12-24,Drinks,Orange juice,1 litre,5.89,4.81,Union Coop,10
+2026-12-24,Drinks,Tea bags,100,10.00,7.00,Union Coop,7
+2026-12-24,Home and baby,Dishwashing liquid,1 litre,6.39,4.35,Lulu Hypermarket,5
+2026-12-24,Home and baby,Toothpaste,100 ml,6.4,5.56,Day To Day,6
+2026-12-24,Home and baby,Diapers,each,0.86,0.48,Lulu Hypermarket,7
