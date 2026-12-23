@@ -1,0 +1,28 @@
+group,name,compared_with,products,cheaper_percent,same_price_percent,dearer_percent
+all,All products,2026-11-22,16565,33.4,48.1,18.4
+all,All products,2026-11-12,5082,28.0,48.1,23.9
+department,Fashion,2026-11-22,529,71.5,21.4,7.2
+department,Sports,2026-11-22,226,57.1,31.4,11.5
+department,Toys,2026-11-22,196,56.1,33.7,10.2
+department,Household,2026-11-22,193,48.7,28.0,23.3
+department,Pantry,2026-11-22,212,46.2,39.2,14.6
+department,Personal care appliances,2026-11-22,186,45.2,36.6,18.3
+department,Audio,2026-11-22,684,44.0,36.3,19.7
+department,Kitchenware,2026-11-22,348,42.2,43.7,14.1
+department,Large appliances,2026-11-22,268,40.7,39.9,19.4
+department,Drinks,2026-11-22,231,39.8,35.9,24.2
+department,TVs,2026-11-22,172,39.0,44.2,16.9
+department,Personal care,2026-11-22,421,37.8,44.2,18.1
+department,Kitchen appliances,2026-11-22,548,37.2,40.5,22.3
+department,Computers,2026-11-22,530,37.0,46.6,16.4
+department,Beauty,2026-11-22,1360,32.2,48.2,19.6
+department,Sports nutrition,2026-11-22,195,31.3,50.8,17.9
+department,Baby,2026-11-22,503,31.2,36.8,32.0
+department,Phones,2026-11-22,975,27.9,55.7,16.4
+department,Health,2026-11-22,487,27.7,62.8,9.4
+department,Home,2026-11-22,674,22.0,63.1,15.0
+department,Gaming,2026-11-22,302,20.2,60.6,19.2
+advertised discount,20% to 29%,2026-11-22,6344,32.8,46.8,20.4
+advertised discount,30% to 39%,2026-11-22,4342,32.9,47.1,20.0
+advertised discount,40% to 49%,2026-11-22,2684,33.1,47.5,19.4
+advertised discount,50% and more,2026-11-22,3195,35.7,52.8,11.5

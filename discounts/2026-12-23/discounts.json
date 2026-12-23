@@ -1,0 +1,205 @@
+{
+ "title": "Are UAE sale prices real?",
+ "source": "https://findcheaperuae.com/are-uae-sales-real",
+ "by": "FindCheaperUAE",
+ "use": "Free to quote with a link to the source",
+ "counted": "2026-12-23",
+ "since": "2026-11-22",
+ "products": 16565,
+ "stores": 52,
+ "cheaper": 33.4,
+ "same": 48.1,
+ "dearer": 18.4,
+ "cheaperBy10": 23.9,
+ "onSaleThen": 91.4,
+ "usualTag": 33,
+ "usualChange": 0,
+ "earlier": {
+  "since": "2026-11-12",
+  "products": 5082,
+  "stores": 30,
+  "cheaper": 28.0,
+  "same": 48.1,
+  "dearer": 23.9
+ },
+ "departments": [
+  {
+   "slug": "fashion",
+   "products": 529,
+   "cheaper": 71.5,
+   "same": 21.4,
+   "dearer": 7.2
+  },
+  {
+   "slug": "sports",
+   "products": 226,
+   "cheaper": 57.1,
+   "same": 31.4,
+   "dearer": 11.5
+  },
+  {
+   "slug": "toys",
+   "products": 196,
+   "cheaper": 56.1,
+   "same": 33.7,
+   "dearer": 10.2
+  },
+  {
+   "slug": "household",
+   "products": 193,
+   "cheaper": 48.7,
+   "same": 28.0,
+   "dearer": 23.3
+  },
+  {
+   "slug": "pantry",
+   "products": 212,
+   "cheaper": 46.2,
+   "same": 39.2,
+   "dearer": 14.6
+  },
+  {
+   "slug": "personal-appliances",
+   "products": 186,
+   "cheaper": 45.2,
+   "same": 36.6,
+   "dearer": 18.3
+  },
+  {
+   "slug": "audio",
+   "products": 684,
+   "cheaper": 44.0,
+   "same": 36.3,
+   "dearer": 19.7
+  },
+  {
+   "slug": "kitchenware",
+   "products": 348,
+   "cheaper": 42.2,
+   "same": 43.7,
+   "dearer": 14.1
+  },
+  {
+   "slug": "appliances",
+   "products": 268,
+   "cheaper": 40.7,
+   "same": 39.9,
+   "dearer": 19.4
+  },
+  {
+   "slug": "drinks",
+   "products": 231,
+   "cheaper": 39.8,
+   "same": 35.9,
+   "dearer": 24.2
+  },
+  {
+   "slug": "tv",
+   "products": 172,
+   "cheaper": 39.0,
+   "same": 44.2,
+   "dearer": 16.9
+  },
+  {
+   "slug": "personal-care",
+   "products": 421,
+   "cheaper": 37.8,
+   "same": 44.2,
+   "dearer": 18.1
+  },
+  {
+   "slug": "kitchen-appliances",
+   "products": 548,
+   "cheaper": 37.2,
+   "same": 40.5,
+   "dearer": 22.3
+  },
+  {
+   "slug": "computers",
+   "products": 530,
+   "cheaper": 37.0,
+   "same": 46.6,
+   "dearer": 16.4
+  },
+  {
+   "slug": "beauty",
+   "products": 1360,
+   "cheaper": 32.2,
+   "same": 48.2,
+   "dearer": 19.6
+  },
+  {
+   "slug": "sports-nutrition",
+   "products": 195,
+   "cheaper": 31.3,
+   "same": 50.8,
+   "dearer": 17.9
+  },
+  {
+   "slug": "baby",
+   "products": 503,
+   "cheaper": 31.2,
+   "same": 36.8,
+   "dearer": 32.0
+  },
+  {
+   "slug": "phones",
+   "products": 975,
+   "cheaper": 27.9,
+   "same": 55.7,
+   "dearer": 16.4
+  },
+  {
+   "slug": "health",
+   "products": 487,
+   "cheaper": 27.7,
+   "same": 62.8,
+   "dearer": 9.4
+  },
+  {
+   "slug": "home",
+   "products": 674,
+   "cheaper": 22.0,
+   "same": 63.1,
+   "dearer": 15.0
+  },
+  {
+   "slug": "gaming",
+   "products": 302,
+   "cheaper": 20.2,
+   "same": 60.6,
+   "dearer": 19.2
+  }
+ ],
+ "bands": [
+  {
+   "from": 20,
+   "products": 6344,
+   "cheaper": 32.8,
+   "same": 46.8,
+   "dearer": 20.4
+  },
+  {
+   "from": 30,
+   "products": 4342,
+   "cheaper": 32.9,
+   "same": 47.1,
+   "dearer": 20.0
+  },
+  {
+   "from": 40,
+   "products": 2684,
+   "cheaper": 33.1,
+   "same": 47.5,
+   "dearer": 19.4
+  },
+  {
+   "from": 50,
+   "products": 3195,
+   "cheaper": 35.7,
+   "same": 52.8,
+   "dearer": 11.5
+  }
+ ],
+ "license": "CC BY 4.0"
+}

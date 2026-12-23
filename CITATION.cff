@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit FindCheaperUAE with a link to https://findcheaperuae.com"
+type: dataset
+title: "UAE price data: supermarket price levels and discount checks"
+abstract: "Price levels of UAE supermarkets measured on thousands of identical products, and a check of advertised discounts in UAE online stores against the prices of a month before."
+authors:
+  - name: "FindCheaperUAE"
+    website: "https://findcheaperuae.com"
+url: "https://findcheaperuae.com"
+repository-code: "https://github.com/findcheaperuae/uae-price-data"
+license: CC-BY-4.0
+date-released: "2026-12-24"
+version: "2026.12"
+keywords: ["United Arab Emirates", "Dubai", "prices", "supermarkets", "groceries", "discounts", "consumer prices", "cost of living"]

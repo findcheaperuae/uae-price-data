@@ -1,0 +1,10 @@
+date,department,cheapest_store,percent_under_average,second_cheapest_store
+2026-12-24,Pantry,Nesto Hypermarket,11,Union Coop
+2026-12-24,Dairy and eggs,Union Coop,9,Nesto Hypermarket
+2026-12-24,Drinks,Union Coop,9,Lulu Hypermarket
+2026-12-24,Meat and fish,Union Coop,11,Lulu Hypermarket
+2026-12-24,Fruit and vegetables,Kibsons,9,Grandiose Supermarket
+2026-12-24,Frozen,Union Coop,8,Lulu Hypermarket
+2026-12-24,Bakery,Lulu Hypermarket,12,Union Coop
+2026-12-24,Snacks,Union Coop,10,Kibsons
+2026-12-24,Household,Day To Day,11,Union Coop

@@ -1,0 +1,28 @@
+date,cheaper_store,other_store,same_products,cheaper_by_percent,cheaper_store_lower_share_percent
+2026-12-24,Nesto Hypermarket,Union Coop,335,4,45
+2026-12-24,Union Coop,Lulu Hypermarket,5162,2.2,66
+2026-12-24,Kibsons,Union Coop,768,0,42
+2026-12-24,Union Coop,Grandiose Supermarket,3619,3.9,63
+2026-12-24,Union Coop,Day To Day,1423,8.2,69
+2026-12-24,Union Coop,Choithrams,1935,10.8,79
+2026-12-24,Union Coop,Spinneys,3284,22.3,94
+2026-12-24,Union Coop,Waitrose,3260,24.4,96
+2026-12-24,Kibsons,Lulu Hypermarket,400,0.8,52
+2026-12-24,Lulu Hypermarket,Grandiose Supermarket,2154,1.7,55
+2026-12-24,Lulu Hypermarket,Day To Day,989,5.9,68
+2026-12-24,Lulu Hypermarket,Choithrams,1275,8,73
+2026-12-24,Lulu Hypermarket,Spinneys,2064,19.1,92
+2026-12-24,Lulu Hypermarket,Waitrose,2061,21.5,94
+2026-12-24,Kibsons,Grandiose Supermarket,381,2.1,56
+2026-12-24,Kibsons,Spinneys,520,17.5,87
+2026-12-24,Kibsons,Waitrose,522,20.1,90
+2026-12-24,Grandiose Supermarket,Day To Day,624,5.6,64
+2026-12-24,Grandiose Supermarket,Choithrams,1010,6.1,64
+2026-12-24,Grandiose Supermarket,Spinneys,1991,17.8,90
+2026-12-24,Grandiose Supermarket,Waitrose,1993,20.2,92
+2026-12-24,Choithrams,Day To Day,440,0.1,57
+2026-12-24,Day To Day,Spinneys,543,13.4,73
+2026-12-24,Day To Day,Waitrose,544,15.9,76
+2026-12-24,Choithrams,Spinneys,1157,11.5,76
+2026-12-24,Choithrams,Waitrose,1157,14.1,82
+2026-12-24,Spinneys,Waitrose,8335,3,85
